@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142b4a">
+    <meta name="description" content="Open a dedicated country profile and in-depth Caribbean topic articles.">
+    <title>Country field guide — Islands &amp; Inlets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="places.js" defer></script>
+    <script src="site.js" defer></script>
+  </head>
+  <body data-page="country">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Islands and Inlets home">
+        <span class="wordmark-icon" aria-hidden="true">✳</span> islands<span class="wordmark-amp">&amp;</span>inlets
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#countries">Places</a>
+        <a href="#country-categories">Topics</a>
+        <a href="sources.html">Sources</a>
+      </nav>
+    </header>
+
+    <main id="country-content">
+      <section class="country-hero" aria-labelledby="country-title">
+        <div class="country-hero-copy">
+          <p class="eyebrow"><a href="index.html">The Caribbean</a> <span aria-hidden="true">/</span> Place field guide</p>
+          <p class="country-index" id="country-index"></p>
+          <h1 id="country-title"></h1>
+          <p class="country-location" id="country-location"></p>
+          <p class="country-intro" id="country-intro"></p>
+          <a class="button button-dark" href="#country-categories">Choose a topic <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="country-art">
+          <img id="country-image" alt="">
+          <figcaption class="country-art-label">A place, many perspectives</figcaption>
+        </figure>
+      </section>
+
+      <section class="category-section" id="country-categories" aria-labelledby="category-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Six dedicated articles</p><h2 id="category-title">Get to <span>know the place.</span></h2></div>
+          <p class="section-aside">Each card opens a separate article with country-specific context, further reading and a five-question quiz.</p>
+        </div>
+        <nav class="category-grid" id="category-grid" aria-label="Country topics"></nav>
+      </section>
+
+      <section class="country-references" id="country-references" aria-labelledby="references-title">
+        <p class="eyebrow">Keep exploring</p>
+        <h2 id="references-title">Sources &amp; further reading</h2>
+        <p class="reference-intro">Use the sources on each topic article to follow up on its subject and check original records where available.</p>
+        <ul class="reference-links">
+          <li><a id="britannica-link" href="https://www.britannica.com/" target="_blank" rel="noreferrer">Encyclopaedia Britannica <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://whc.unesco.org/en/list/" target="_blank" rel="noreferrer">UNESCO World Heritage List <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://ich.unesco.org/en/lists" target="_blank" rel="noreferrer">UNESCO Intangible Cultural Heritage <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://caricom.org/member-states-and-associate-members/" target="_blank" rel="noreferrer">CARICOM member information <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.fao.org/americas/en/" target="_blank" rel="noreferrer">FAO regional research <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p class="source-note">References are research starting points. Add a precise, topic-specific bibliography here as sources are supplied and checked.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer country-footer">
+      <div class="footer-bottom"><a class="footer-back" href="index.html#countries">← Browse all places</a><a href="index.html#sources">About this guide &amp; sources ↗</a></div>
+    </footer>
+  </body>
+</html>
